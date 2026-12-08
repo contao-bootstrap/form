@@ -17,6 +17,12 @@
                 <referencedMethod name="Doctrine\DBAL\Schema\AbstractSchemaManager::listTableColumns"/>
             </errorLevel>
         </DeprecatedMethod>
+        <UndefinedClass>
+            <errorLevel type="suppress">
+                <!-- The LayoutEvent is available since Contao 5.7, the listener is not called in older versions. -->
+                <referencedClass name="Contao\CoreBundle\Event\LayoutEvent"/>
+            </errorLevel>
+        </UndefinedClass>
     </issueHandlers>
 
     <universalObjectCrates>
