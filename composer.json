@@ -35,7 +35,7 @@
     "contao/core-bundle": "^5.3",
     "doctrine/dbal": "^3.10 || ^4.0",
     "mvo/contao-group-widget": "^1.4",
-    "netzmacht/contao-form-designer": "^1.4.4",
+    "netzmacht/contao-form-designer": "^1.5",
     "netzmacht/html": "^2.0.2 || ^3.0",
     "symfony/config": "^6.4 || ^7.4",
     "symfony/dependency-injection": "^6.4 || ^7.4",
