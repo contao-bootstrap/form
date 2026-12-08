@@ -7,6 +7,18 @@
         </ignoreFiles>
     </projectFiles>
 
+    <issueHandlers>
+        <DeprecatedMethod>
+            <errorLevel type="suppress">
+                <!--
+                    listTableColumns() is deprecated in DBAL 4 in favor of introspectTableColumnsByUnquotedName().
+                    The replacement is not available in DBAL 3, so suppressed for compatibility.
+                -->
+                <referencedMethod name="Doctrine\DBAL\Schema\AbstractSchemaManager::listTableColumns"/>
+            </errorLevel>
+        </DeprecatedMethod>
+    </issueHandlers>
+
     <universalObjectCrates>
         <class name="Contao\Widget"/>
     </universalObjectCrates>
