@@ -29,7 +29,7 @@
     "source": "https://github.com/contao-bootstrap/form"
   },
   "require": {
-    "php": "^8.2",
+    "php": "^8.3",
     "contao-bootstrap/core": "^3.0",
     "contao-community-alliance/meta-palettes": "^2.0",
     "contao/core-bundle": "^5.3",
