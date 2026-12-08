@@ -28,7 +28,8 @@
     },
     "psalm": {
       "configuration": {
-        "errorLevel": "3"
+        "errorLevel": "3",
+        "findUnusedIssueHandlerSuppression": "false"
       }
     }
   }
