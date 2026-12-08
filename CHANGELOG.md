@@ -2,7 +2,71 @@
 Changelog
 =========
 
-=======
+Unreleased
+----------
+
+3.1.0 (2026-12-08)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/form/compare/3.0.4...3.1.0)
+
+### Added
+
+ - Register the default form layout for modern layouts of Contao 5.7.
+ - Support doctrine/dbal 4.
+
+### Changed
+
+ - Require PHP 8.3.
+ - Require netzmacht/contao-form-designer ^1.5.
+ - Raise the minimum version of doctrine/dbal 3 to 3.10.
+
+### Fixed
+
+ - Conflict with terminal42/escargot 1.6.0, which requires the Composer plugin terminal42/contao-build-tools
+   and aborts the installation.
+
+3.0.4 (2026-06-03)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/form/compare/3.0.3...3.0.4)
+
+### Fixed
+
+ - Fix unchecked checkboxes not being submitted.
+
+3.0.3 (2026-06-03)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/form/compare/3.0.2...3.0.3)
+
+### Changed
+
+ - Require PHP 8.2 and Contao ^5.3, support Symfony 7.4.
+ - Register hooks with the `#[AsHook]` attribute.
+
+3.0.2 (2025-04-24)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/form/compare/3.0.1...3.0.2)
+
+### Changed
+
+ - Require Contao ^4.13.37 or ^5.3.
+
+3.0.1 (2024-02-13)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/form/compare/3.0.0...3.0.1)
+
+### Fixed
+
+ - Restore compatibility with latest captcha changes.
+
+### Removed
+
+ - Template `fd_control_captcha_bs_horizontal`.
+
 3.0.0
 -----
 
