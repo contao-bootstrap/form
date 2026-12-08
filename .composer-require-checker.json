@@ -7,6 +7,7 @@
     "Contao\\ManagerPlugin\\Bundle\\BundlePluginInterface",
     "Contao\\ManagerPlugin\\Bundle\\Config\\BundleConfig",
     "Contao\\ManagerPlugin\\Bundle\\Parser\\ParserInterface",
+    "Contao\\CoreBundle\\Event\\LayoutEvent",
     "Contao\\ManagerPlugin\\Config\\ConfigPluginInterface"
   ]
 }
